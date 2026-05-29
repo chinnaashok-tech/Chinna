@@ -1,0 +1,6 @@
+{
+  "name": "FinAI Tracker",
+  "description": "Smart offline-first finance tracker featuring AI SMS parser, conversational chatbot support, custom monthly spending predictions, savings goals, category budgets, and recurring reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
